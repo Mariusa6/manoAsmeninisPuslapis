@@ -1,0 +1,136 @@
+/* Global styles */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background-color: #e5edf2;
+}
+
+/* Header styles */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5em 2em;
+  background-color: #d5e3f0;
+}
+
+.logo {
+  font-size: 1.2em;
+  font-weight: 100;
+  font-size: 36px;
+}
+
+nav button {
+  margin-left: 1em;
+  padding: 0.5em 1em;
+  border-radius: 999px;
+  border: 1px solid #333;
+  background: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+nav .blue {
+  background-color: #008cfa;
+  color: white;
+  border: none;
+}
+
+/* Hero section styles */
+
+.hero {
+  text-align: center;
+  margin-top: 20vh;
+  height: 80vh;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  color: #33220e;
+  margin-bottom: 3vh;
+}
+
+.hero p {
+  font-weight: bold;
+  margin-top: 1em;
+}
+
+.arrow {
+  display: inline-block;
+  font-size: 2.5em;
+  color: #333;
+  margin-top: 55vh;   
+  text-decoration: none;
+  animation: bounce 1.5s infinite;
+  cursor: pointer;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(5px); }
+}
+
+/* CV section styles */
+
+#CV h2 {
+  text-align: center;
+  font-size: 2em;
+  color: #33220e;
+  margin-top: 3em;
+  padding-top: 1em;
+}
+
+
+.cv-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0 auto;
+  gap: 2em;
+  padding: 2em;
+  min-height: 100vh;
+}
+
+.cv-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2em;
+  grid-auto-rows: 1fr;
+  width: calc(100vw - 4em);
+}
+
+.cv-item {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1em;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Footer styles */
+
+footer {
+  background-color: #d5e3f0;
+  padding: 1.5em 2em;
+  margin-top: 3em;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+footer p {
+  margin: 0;
+  font-weight: 400;
+  color: #33220e;
+}
